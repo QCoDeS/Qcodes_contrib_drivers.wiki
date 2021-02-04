@@ -3,7 +3,7 @@
 ## The release process
 Ok, the release process with our new triggering of the pipeline made releasing a lot easier.
 
-1. **Find the changes since last release for the release description **
+1. **Find the changes since last release for the release description**
 
 The command `git log <last release>..HEAD` is useful to print all changes since last release. You can add `--merges --first-parent` to the `git log` command to only show merge commits. `--reverse` is helpful too. That is: `git log <last release>..HEAD --merges --first-parent --reverse`
 
