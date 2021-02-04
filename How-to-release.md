@@ -15,7 +15,7 @@ Save this information in a changelog text file.
 
 Make a release on GitHub:
 
-from the `master` branch created above (!), go to Code->Releases->New Draft, copy changelog into the description, give the release a title that is consistent with previous releases, use `v<version>` as a tag (notice the `v`; for example, `v0.8.0`).
+Go to Code->Releases->Draft a new release, choose Target: `main` as the release branch and copy changelog into the description, give the release a title that is consistent with previous releases, use `v<version>` as a tag (notice the `v`; for example, `v0.8.0`).
 Save as draft
 Make sure that CI passes. Re-run the pipeline if you're in doubt.
 Click publish to publish the release
